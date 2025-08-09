@@ -1,0 +1,113 @@
+/* Base Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+h1, h2, h3, h5 {
+    margin: 5px 0;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+}
+
+h5 {
+    font-weight: normal;
+    color: #555;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+/* Profile Image */
+.profile-img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 3px solid #2c3e50;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Contact List */
+.ul1 {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 40px;
+    border: 2px solid black;
+    background-color: aliceblue;
+    padding: 15px;
+    margin: 0;
+    justify-content: center;
+}
+
+.ul1 li {
+    font-weight: bold;
+}
+
+/* Skills */
+.skill {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Education & Internship Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+    vertical-align: top;
+    border-bottom: 1px solid #ddd;
+}
+
+.year {
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* Internship Lists */
+.Artical-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 5px 0 0 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .ul1, .skill, .Artical-items {
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    td {
+        display: block;
+        width: 100%;
+    }
+
+    .year {
+        text-align: left;
+    }
+}
